@@ -15,5 +15,8 @@
   },
   "scripts": {
     "test": "npm test --workspaces && node --test test/*.test.js"
+  },
+  "overrides": {
+    "color-convert": "npm:@unabandoned/color-convert@^3.3.0"
   }
 }
